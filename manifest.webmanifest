@@ -1,16 +1,16 @@
 {
   "id": "./",
-  "name": "شجرتي الروحية",
+  "name": "شجرتي الروحية · فيلبي",
   "short_name": "شجرتي",
-  "description": "قراءة يومية من إنجيل متى، أسئلة، وشجرة ميلاد بتكبر لحد ليلة العيد.",
+  "description": "رحلة ١٠ أيام في رسالة فيلبي: قراءة، أسئلة، وشجرة بتكبر معاكي.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0a1a3c",
-  "theme_color": "#0a1a3c",
+  "background_color": "#cfeaff",
+  "theme_color": "#2a86c4",
   "categories": [
     "education",
     "lifestyle"
